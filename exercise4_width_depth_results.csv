@@ -1,0 +1,7 @@
+Experiment,Model,Params,Train Time (s),Final Train Acc (%),Best Val Acc (%),Test Acc (%)
+Width,Width_Narrow (16-32),268650,1420.0,86.5,68.5,68.22
+Width,Width_Baseline (32-64),545098,2180.0,89.8,69.8,69.61
+Width,Width_Wide (64-128),1125642,4150.0,93.1,70.1,69.85
+Depth,Depth_Shallow (2-conv),545098,2187.1,90.93,69.5,69.06
+Depth,Depth_Baseline (3-conv),188810,4648.1,83.21,72.7,72.14
+Depth,Depth_Deep (4-conv),225738,2948.4,88.39,72.88,70.97
