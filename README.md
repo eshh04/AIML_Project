@@ -32,7 +32,7 @@ The project consists of four exercises:
 
 | Group Member | Student ID | Role | Assigned Exercise |
 |---|---|---|---|
-| Alawala Jyarathna | 10965398 | Group Leader | Exercise 1 - MLP |
+| Alawala Jyarathna | 10965398 | Group Leader | Exercise 1 - MLP, Project Coordination and Final Integration |
 | H.A.S.R. Habaragoda | 10965385 | Group Member | Exercise 2 - CNN |
 | Amarasinghe Santhusa | 10965547 | Group Member | Exercise 3 - Regularisation |
 | KGK Tharuka | 10965576 | Group Member | Exercise 4 - Width and Depth |
