@@ -1,0 +1,7 @@
+Model,Params,Train Time (s),Final Train Acc (%),Best Val Acc (%),Final Val Acc (%),Val Loss,Test Acc (%),Test Loss,Experiment,Final Train Loss
+Width_Narrow (16-32),268650,388.3,80.86,69.58,68.82,0.9726,68.22,0.9855,Width,0.5475
+Width_Baseline (32-64),545098,498.7,87.92,69.92,69.4,1.0809,69.61,1.0938,Width,0.3453
+Width_Wide (64-128),1125642,1965.4,95.65,72.28,70.68,1.4301,69.85,1.5233,Width,0.1268
+Depth_2conv (= Width_Baseline),545098,992.6,90.93,69.5,68.5,1.2422,69.06,1.239,Depth,0.2546
+Depth_3conv,188810,1035.6,83.21,72.7,72.7,0.8459,72.14,0.8722,Depth,0.4763
+Depth_4conv,225738,569.3,88.39,72.88,70.9,1.0598,70.97,1.0633,Depth,0.3223
